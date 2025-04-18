@@ -13,3 +13,9 @@ Aplikasi ini dikembangkan menggunakan Dart, bahasa pemrograman yang menjadi dasa
 
 # Backend
 Untuk sisi backend, Hibiki Point dibangun menggunakan JavaScript dengan runtime Node.js dan framework Express.js sebagai modul utamanya. Dengan kombinasi ini, diharapkan pengembangan dapat lebih cepat dan skalabel, serta mampu menangani berbagai kebutuhan API dengan efisien. Node.js memungkinkan aplikasi untuk berjalan dengan performa tinggi berkat model event-driven dan non-blocking I/O-nya, sementara Express.js menyederhanakan pembuatan endpoint API dengan routing yang fleksibel dan middleware yang powerful. Selain itu, ekosistem npm (Node Package Manager) yang kaya akan library dan tools memastikan proses pengembangan menjadi lebih produktif.
+
+# MOCKUP
+[LINK MOCKUP](https://www.figma.com/design/ntwq4J6YCwPJWzR2FrYSLB/HIBIKI-POINT?node-id=0-1&t=r05wN0FscwWSHRIo-1)
+
+# Entity Relationship Diagram
+[LINK ERD](https://www.figma.com/board/jItD8Aq4ZorhiDCfZtI55c/Entity-Relationship-Diagram?node-id=0-1&t=kuajEisLZwUvPsCZ-1)
