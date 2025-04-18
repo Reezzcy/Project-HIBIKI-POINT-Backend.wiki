@@ -19,4 +19,5 @@ Untuk sisi backend, Hibiki Point dibangun menggunakan JavaScript dengan runtime 
 
 # Entity Relationship Diagram
 [DESAIN ERD](https://www.figma.com/board/jItD8Aq4ZorhiDCfZtI55c/Entity-Relationship-Diagram?node-id=0-1&t=kuajEisLZwUvPsCZ-1)
+
 [TABEL](https://github.com/Reezzcy/Project-HIBIKI-POINT-Backend/wiki/ERD-Database)
