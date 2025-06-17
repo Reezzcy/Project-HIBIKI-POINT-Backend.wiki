@@ -31,7 +31,7 @@ API Gateway meneruskan ke service target.
 Event dikirim ke RabbitMQ.
 Event diproses oleh Notification dan Logging Service.
 
-3.Diagram Urutan (Sequence Diagram)
+3. Diagram Urutan (Sequence Diagram)
 ![Sequence](https://github.com/user-attachments/assets/2778d1ea-729b-4d91-b4d2-2c7f77687f64)
 Alur Proses:
 Pengguna mengklik tombol “Login with Google”.
