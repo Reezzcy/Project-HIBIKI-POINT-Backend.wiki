@@ -1,4 +1,4 @@
-1. Gambaran Umum Arsitektur
+1. Gambaran Umum Arsitektur                                                                                                            
 Sistem HIBIKI POINT dirancang dengan pendekatan Service Oriented Architecture (SOA) yang diimplementasikan dalam bentuk arsitektur microservices. Tujuan dari pendekatan ini adalah untuk menghasilkan sistem yang modular, dapat diskalakan, dan mudah dikembangkan secara terpisah berdasarkan fungsinya.
 Setiap komponen layanan dijalankan secara terisolasi menggunakan Docker container, dikoordinasikan melalui API Gateway, dan dikomunikasikan secara asinkron menggunakan message broker RabbitMQ. Pengguna berinteraksi melalui antarmuka web yang terhubung dengan NGINX reverse proxy, yang juga berfungsi sebagai pintu masuk trafik eksternal yang diamankan oleh SSL/TLS.
 
